@@ -1,0 +1,36 @@
+h2{
+    text-align: center;
+}
+
+.form{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+input, select, button{
+    padding: 6px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+button{
+    cursor: pointer;
+}
+
+.error{
+    color: red;
+    font-size: 12px;
+    display: block;
+}
